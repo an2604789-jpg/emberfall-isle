@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Isle — a tiny survival game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <section id="hud-top">
+    <div class="meter" id="health-meter">
+      <span class="meter-label">Health</span>
+      <div class="meter-track"><div class="meter-fill health" id="health-fill"></div></div>
+      <span class="meter-value" id="health-value">100</span>
+    </div>
+    <div class="meter" id="hunger-meter">
+      <span class="meter-label">Hunger</span>
+      <div class="meter-track"><div class="meter-fill hunger" id="hunger-fill"></div></div>
+      <span class="meter-value" id="hunger-value">100</span>
+    </div>
+    <div id="clock">
+      <span id="day-label">Day 1</span>
+      <span id="phase-label">Morning</span>
+      <div class="meter-track slim"><div class="meter-fill clock" id="clock-fill"></div></div>
+    </div>
+  </section>
+
+  <section id="hud-bottom">
+    <div id="inventory" aria-label="Inventory"></div>
+    <div id="message">Gather wood and berries before dark. Press E near a tree.</div>
+  </section>
+
+  <section id="build-panel" hidden>
+    <h2>Craft &amp; build</h2>
+    <ul id="recipes"></ul>
+    <p class="hint">Press 1–4 to craft. Walls and fire keep the night wolves back.</p>
+  </section>
+
+  <section id="overlay">
+    <h1>Emberfall Isle</h1>
+    <p>Survive the island: gather by day, build before dusk, keep the fire lit at night.</p>
+    <ul class="controls">
+      <li><b>WASD / arrows</b> move</li>
+      <li><b>E</b> gather &nbsp; <b>Click</b> strike &nbsp; <b>Q</b> eat berries</li>
+      <li><b>1</b> campfire &nbsp; <b>2</b> wall &nbsp; <b>3</b> torch &nbsp; <b>4</b> cook meal</li>
+      <li><b>B</b> craft panel &nbsp; <b>R</b> restart</li>
+    </ul>
+    <p class="start">Press any key or click to start</p>
+  </section>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
